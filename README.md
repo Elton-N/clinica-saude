@@ -1,6 +1,6 @@
 # clinica-saude - Sistema de Cálculo de IMC
 
-Este é um projeto acadêmico desenvolvido em Java durante o curso de Desenvolvimento de Sistemas no SENAI. O sistema utiliza a biblioteca Java Swing para oferecer uma interface gráfica simples e intuitiva para o cálculo de IMC (Índice de Massa Corporal).
+Este é um exercicio desenvolvido em Java durante o curso de Desenvolvimento de Sistemas no SENAI. O sistema utiliza a biblioteca Java Swing para oferecer uma interface gráfica simples e intuitiva para o cálculo de IMC (Índice de Massa Corporal).
 
 🚀 Funcionalidades
 Cálculo de IMC: Entrada de dados para Peso e Altura com processamento automático.
